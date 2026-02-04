@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animals & Stock — C&T Exotics</title>
+  <meta name="description" content="Explore the incredible species we regularly carry at C&T Exotics — snakes, lizards, tortoises, amphibians, invertebrates and exotic mammals. Stock changes weekly.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦎</text></svg>">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="nav" role="navigation">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo"><img src="images/new-logo.png" alt="C&T Exotics" class="nav__logo-img">C&T <span>Exotics</span></a>
+      <div class="nav__links">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="visit-us.html" class="nav__link">Visit Us</a>
+        <a href="animals.html" class="nav__link active">Animals</a>
+        <a href="events.html" class="nav__link">Events</a>
+        <a href="scale-club.html" class="nav__link">Scale Club</a>
+        <a href="holiday-boarding.html" class="nav__link">Boarding</a>
+        <a href="pocket-zoo.html" class="nav__link">Pocket Zoo</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+      </div>
+      <a href="visit-us.html" class="btn btn--primary btn--small nav__cta">Plan Your Visit</a>
+      <a href="tel:01442834446" class="nav__phone">📞 01442 834446</a>
+      <button class="nav__toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-nav" role="navigation">
+    <a href="index.html" class="mobile-nav__link">Home</a>
+    <a href="visit-us.html" class="mobile-nav__link">Visit Us</a>
+    <a href="animals.html" class="mobile-nav__link">Animals & Stock</a>
+    <a href="events.html" class="mobile-nav__link">Events & Workshops</a>
+    <a href="scale-club.html" class="mobile-nav__link">The Scale Club</a>
+    <a href="holiday-boarding.html" class="mobile-nav__link">Holiday Boarding</a>
+    <a href="pocket-zoo.html" class="mobile-nav__link">Pocket Zoo</a>
+    <a href="contact.html" class="mobile-nav__link">Contact</a>
+    <div class="mobile-nav__contact"><a href="tel:01442834446">📞 01442 834446</a></div>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero hero--short">
+    <div class="hero__bg">
+      <img src="images/hero-shop.jpg" alt="Close-up of a stunning golden snake at C&T Exotics" loading="eager">
+    </div>
+    <div class="container">
+      <div class="hero__content hero__content--center">
+        <div class="hero__label">Our Animals</div>
+        <h1 class="hero__title">Discover <em>Extraordinary</em> Creatures</h1>
+        <p class="hero__subtitle">Stock changes every week. These are the incredible species we regularly carry — visit to see who's waiting for you.</p>
+        <div class="hero__ctas">
+          <a href="visit-us.html" class="btn btn--primary btn--large">Plan Your Visit</a>
+          <a href="#animals" class="btn btn--outline btn--large">Browse Species</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Explore</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============ IMPORTANT NOTICE ============ -->
+  <section class="section section--dark">
+    <div class="container">
+      <div class="callout" style="text-align:center;max-width:800px;margin:0 auto;" data-animate>
+        <h4>📋 Live Stock Changes Weekly</h4>
+        <p>Our stock changes weekly. The animals below represent species we typically carry. For the current stock list, sign up for our <strong style="color:var(--green);">Friday email</strong> or visit the shop.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CATEGORY FILTER & ANIMAL LISTINGS ============ -->
+  <section class="section section--earth" id="animals">
+    <div class="container">
+      <div class="section__header" data-animate>
+        <span class="section-label">Browse by Category</span>
+        <h2>Species We Regularly Carry</h2>
+        <p>From beginner-friendly corn snakes to advanced monitor lizards — we stock a huge range of captive-bred exotic animals.</p>
+      </div>
+
+      <!-- Category Filter Buttons -->
+      <div class="category-filter" data-animate>
+        <button class="category-btn active" data-category="all">All</button>
+        <button class="category-btn" data-category="snakes">Snakes</button>
+        <button class="category-btn" data-category="lizards">Lizards</button>
+        <button class="category-btn" data-category="chelonia">Chelonia</button>
+        <button class="category-btn" data-category="amphibians">Amphibians</button>
+        <button class="category-btn" data-category="invertebrates">Invertebrates</button>
+        <button class="category-btn" data-category="mammals">Exotic Mammals</button>
+      </div>
+
+      <!-- ===== SNAKES ===== -->
+      <div class="animal-category active" data-category="snakes">
+        <div class="animal-category__header" data-animate>
+          <div class="animal-category__intro">
+            <h3>🐍 Snakes</h3>
+            <p>Boas, pythons, corn snakes, kingsnakes and more. Many of our snakes are bred in-house right here at Greinan Farm, so you know exactly where your animal came from.</p>
+          </div>
+        </div>
+        <div class="animal-grid" data-animate>
+          <div class="img-card">
+            <div class="img-card__image">
+              <img src="images/pythons.jpg" alt="Royal Python coiled in vivarium" loading="lazy">
+            </div>
+            <div class="img-card__body">
+              <h4 class="img-card__title">Royal Python</h4>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+                <span class="img-card__meta">Multiple morphs available</span>
+                <span class="img-card__price">From £80</span>
+              </div>
+            </div>
+          </div>
+          <div class="img-card">
+            <div class="img-card__image">
+              <img src="images/corn-snakes.jpg" alt="Corn Snake with vibrant orange colouring" loading="lazy">
+            </div>
+            <div class="img-card__body">
+              <h4 class="img-card__title">Corn Snake</h4>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+                <span class="img-card__meta">Ideal first snake</span>
+                <span class="img-card__price">From £45</span>
+              </div>
+            </div>
+          </div>
+          <div class="img-card">
+            <div class="img-card__image">
+              <img src="images/boas.jpg" alt="Boa Constrictor draped across branch" loading="lazy">
+            </div>
+            <div class="img-card__body">
+              <h4 class="img-card__title">Boa Constrictor</h4>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+                <span class="img-card__meta">Captive bred</span>
+                <span class="img-card__price">From £150</span>
+              </div>
+            </div>
+          </div>
+          <div class="img-card">
+            <div class="img-card__image">
+              <img src="images/kingsnakes.jpg" alt="Vivid green tree python - kingsnake representative" loading="lazy">
+            </div>
+            <div class="img-card__body">
+              <h4 class="img-card__title">Kingsnake</h4>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+                <span class="img-card__meta">Variety of species</span>
+                <span class="img-card__price">From £60</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== LIZARDS ===== -->
+      <div class="animal-category active" data-category="lizards">
+        <div class="animal-category__header" data-animate>
+          <div class="animal-category__intro">
+            <h3>🦎 Lizards</h3>
+            <p>Geckos, bearded dragons, monitor lizards, chameleons and more. From beginner-friendly leopard geckos to stunning panther chameleons — we carry an exceptional range.</p>
+          </div>
+        </div>
+        <div class="animal-grid" data-animate>
+          <div class="img-card">
+            <div class="img-card__image">
+              <img src="images/geckos.jpg" alt="Leopard Gecko with spotted pattern" loading="lazy">
+            </div>
+            <div class="img-card__body">
+              <h4 class="img-card__title">Leopard Gecko</h4>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+                <span class="img-card__meta">Multiple morphs</span>
+                <span class="img-card__price">From £45</span>
+              </div>
+            </div>
+          </div>
+          <div class="img-card">
+            <div class="img-card__image">
+              <img src="images/agamids.jpg" alt="Bearded Dragon basking under heat lamp" loading="lazy">
+            </div>
+            <div class="img-card__body">
+              <h4 class="img-card__title">Bearded Dragon</h4>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+                <span class="img-card__meta">Great family pet</span>
+                <span class="img-card__price">From £70</span>
+              </div>
+            </div>
+          </div>
+          <div class="img-card">
+            <div class="img-card__image">
+              <img src="images/varanus.jpg" alt="Chameleon with vivid green colouring" loading="lazy">
+            </div>
+            <div class="img-card__body">
+              <h4 class="img-card__title">Chameleon</h4>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+                <span class="img-card__meta">Panther &amp; Veiled</span>
+                <span class="img-card__price">From £120</span>
+              </div>
+            </div>
+          </div>
+          <div class="img-card">
+            <div class="img-card__image">
+              <img src="images/other-lizards.jpg" alt="Crested Gecko clinging to glass" loading="lazy">
+            </div>
+            <div class="img-card__body">
+              <h4 class="img-card__title">Crested Gecko</h4>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+                <span class="img-card__meta">Low maintenance</span>
+                <span class="img-card__price">From £55</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== CHELONIA ===== -->
+      <div class="animal-category active" data-category="chelonia">
+        <div class="animal-category__header" data-animate>
+          <div class="animal-category__intro">
+            <h3>🐢 Chelonia</h3>
+            <p>Tortoises and turtles, from Hermann's to Red-foots. These ancient, charismatic animals make wonderful long-term companions and we always have a selection available.</p>
+          </div>
+        </div>
+        <div class="animal-grid" data-animate>
+          <div class="img-card">
+            <div class="img-card__image">
+              <img src="images/chelonia.jpg" alt="Hermann's Tortoise walking through garden" loading="lazy">
+            </div>
+            <div class="img-card__body">
+              <h4 class="img-card__title">Hermann's Tortoise</h4>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+                <span class="img-card__meta">UK's favourite tortoise</span>
+                <span class="img-card__price">From £180</span>
+              </div>
+            </div>
+          </div>
+          <div class="img-card">
+            <div class="img-card__image">
+              <img src="images/chelonia.jpg" alt="Red-foot Tortoise with distinctive shell markings" loading="lazy">
+            </div>
+            <div class="img-card__body">
+              <h4 class="img-card__title">Red-foot Tortoise</h4>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+                <span class="img-card__meta">Tropical species</span>
+                <span class="img-card__price">From £200</span>
+              </div>
+            </div>
+          </div>
+          <div class="img-card">
+            <div class="img-card__image">
+              <img src="images/chelonia.jpg" alt="Horsfield's Tortoise in outdoor enclosure" loading="lazy">
+            </div>
+            <div class="img-card__body">
+              <h4 class="img-card__title">Horsfield's Tortoise</h4>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+                <span class="img-card__meta">Hardy &amp; easy to keep</span>
+                <span class="img-card__price">From £150</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== AMPHIBIANS ===== -->
+      <div class="animal-category active" data-category="amphibians">
+        <div class="animal-category__header" data-animate>
+          <div class="animal-category__intro">
+            <h3>🐸 Amphibians</h3>
+            <p>Poison dart frogs, tree frogs, axolotls and more. These jewel-like creatures are endlessly fascinating — from the vivid colours of dart frogs to the alien charm of axolotls.</p>
+          </div>
+        </div>
+        <div class="animal-grid" data-animate>
+          <div class="img-card">
+            <div class="img-card__image">
+              <img src="images/amphibians.jpg" alt="Red-Eyed Tree Frog perched on leaf" loading="lazy">
+            </div>
+            <div class="img-card__body">
+              <h4 class="img-card__title">Red-Eyed Tree Frog</h4>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+                <span class="img-card__meta">Iconic species</span>
+                <span class="img-card__price">From £40</span>
+              </div>
+            </div>
+          </div>
+          <div class="img-card">
+            <div class="img-card__image">
+              <img src="images/amphibians.jpg" alt="Poison Dart Frog with vivid blue and black pattern" loading="lazy">
+            </div>
+            <div class="img-card__body">
+              <h4 class="img-card__title">Poison Dart Frog</h4>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+                <span class="img-card__meta">Multiple species</span>
+                <span class="img-card__price">From £35</span>
+              </div>
+            </div>
+          </div>
+          <div class="img-card">
+            <div class="img-card__image">
+              <img src="images/amphibians.jpg" alt="Axolotl swimming in clear water" loading="lazy">
+            </div>
+            <div class="img-card__body">
+              <h4 class="img-card__title">Axolotl</h4>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+                <span class="img-card__meta">Wild &amp; leucistic morphs</span>
+                <span class="img-card__price">From £30</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== INVERTEBRATES ===== -->
+      <div class="animal-category active" data-category="invertebrates">
+        <div class="animal-category__header" data-animate>
+          <div class="animal-category__intro">
+            <h3>🕷️ Invertebrates</h3>
+            <p>Tarantulas, scorpions, mantids, millipedes and more. Our invertebrate collection spans docile beginners to advanced display species — all captive-bred where possible.</p>
+          </div>
+        </div>
+        <div class="animal-grid" data-animate>
+          <div class="img-card">
+            <div class="img-card__image">
+              <img src="images/encounter-1.jpg" alt="Mexican Red Knee Tarantula at C&T Exotics" loading="lazy">
+            </div>
+            <div class="img-card__body">
+              <h4 class="img-card__title">Mexican Red Knee Tarantula</h4>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+                <span class="img-card__meta">Docile &amp; iconic</span>
+                <span class="img-card__price">From £50</span>
+              </div>
+            </div>
+          </div>
+          <div class="img-card">
+            <div class="img-card__image">
+              <img src="images/encounter-2.jpg" alt="Emperor Scorpion at C&T Exotics" loading="lazy">
+            </div>
+            <div class="img-card__body">
+              <h4 class="img-card__title">Emperor Scorpion</h4>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+                <span class="img-card__meta">Glows under UV</span>
+                <span class="img-card__price">From £25</span>
+              </div>
+            </div>
+          </div>
+          <div class="img-card">
+            <div class="img-card__image">
+              <img src="images/exotic-mammals.jpg" alt="Praying Mantis at C&T Exotics" loading="lazy">
+            </div>
+            <div class="img-card__body">
+              <h4 class="img-card__title">Praying Mantis</h4>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+                <span class="img-card__meta">Fascinating hunters</span>
+                <span class="img-card__price">From £15</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== EXOTIC MAMMALS ===== -->
+      <div class="animal-category active" data-category="mammals">
+        <div class="animal-category__header" data-animate>
+          <div class="animal-category__intro">
+            <h3>🦔 Exotic Mammals</h3>
+            <p>Select exotic mammals including pygmy hedgehogs, sugar gliders and more. Toni specialises in these charismatic little creatures and can advise on care, diet and bonding.</p>
+          </div>
+        </div>
+        <div class="animal-grid" data-animate>
+          <div class="img-card">
+            <div class="img-card__image">
+              <img src="images/exotic-mammals.jpg" alt="African Pygmy Hedgehog curled up" loading="lazy">
+            </div>
+            <div class="img-card__body">
+              <h4 class="img-card__title">African Pygmy Hedgehog</h4>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+                <span class="img-card__meta">Hand-reared</span>
+                <span class="img-card__price">From £150</span>
+              </div>
+            </div>
+          </div>
+          <div class="img-card">
+            <div class="img-card__image">
+              <img src="images/exotic-mammals.jpg" alt="Sugar Glider resting in pouch" loading="lazy">
+            </div>
+            <div class="img-card__body">
+              <h4 class="img-card__title">Sugar Glider</h4>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+                <span class="img-card__meta">Bonded pairs available</span>
+                <span class="img-card__price">From £200</span>
+              </div>
+            </div>
+          </div>
+          <div class="img-card">
+            <div class="img-card__image">
+              <img src="images/exotic-mammals.jpg" alt="Degus exploring their enclosure" loading="lazy">
+            </div>
+            <div class="img-card__body">
+              <h4 class="img-card__title">Degus</h4>
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-top:0.5rem;">
+                <span class="img-card__meta">Social &amp; intelligent</span>
+                <span class="img-card__price">From £25</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ CAPTIVE BRED BADGE ============ -->
+  <section class="section section--dark section--decorated">
+    <div class="container">
+      <div style="text-align:center;max-width:800px;margin:0 auto 3.5rem;" data-animate>
+        <div style="font-size:3.5rem;margin-bottom:1.5rem;">🇬🇧</div>
+        <h2>Bred Right Here at <em style="color:var(--green);font-style:normal;">Greinan Farm</em></h2>
+        <p style="font-size:1.15rem;margin-top:1rem;">Many of our animals are bred right here at Greinan Farm — UK captive-bred with pride and care. When you buy from us, you know exactly where your animal came from, how it was raised, and that it's healthy from day one.</p>
+      </div>
+      <div class="stats" data-animate>
+        <div class="stat">
+          <div class="stat__number">15+</div>
+          <div class="stat__label">Years Experience</div>
+        </div>
+        <div class="stat">
+          <div class="stat__number">50+</div>
+          <div class="stat__label">Species</div>
+        </div>
+        <div class="stat">
+          <div class="stat__number">UK</div>
+          <div class="stat__label">Captive Bred</div>
+        </div>
+        <div class="stat">
+          <div class="stat__number">♾️</div>
+          <div class="stat__label">Lifetime Aftercare</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NOT SURE WHERE TO START? ============ -->
+  <section class="section section--earth">
+    <div class="container">
+      <div class="section__header" data-animate>
+        <span class="section-label">Need Help?</span>
+        <h2>Not Sure Where to Start?</h2>
+        <p>Whether you're choosing your first reptile or looking for expert advice on an animal you already own, we're here to help.</p>
+      </div>
+
+      <div class="grid grid--2" data-animate>
+        <div class="card">
+          <div class="card__icon">🎓</div>
+          <h4 class="card__title">First Reptile Workshop</h4>
+          <p class="card__text">Thinking about your first exotic pet? Our beginner workshops cover everything from choosing the right species to setting up the perfect habitat. Hands-on and expert-led.</p>
+          <a href="events.html" class="card__link">View Upcoming Workshops <span>&rarr;</span></a>
+        </div>
+        <div class="card">
+          <div class="card__icon">💚</div>
+          <h4 class="card__title">Free Health Checks</h4>
+          <p class="card__text">Already have an exotic pet? Bring them in for a complimentary health check. No appointment needed — just pop in during opening hours and our team will take a look.</p>
+          <a href="contact.html" class="card__link">Get in Touch <span>&rarr;</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STOCK LIST CTA / NEWSLETTER ============ -->
+  <section class="section section--green">
+    <div class="container">
+      <div class="newsletter" data-animate>
+        <h3>📬 Get the Friday Stock List</h3>
+        <p>New arrivals, back in stock, and animals you won't find anywhere else. Delivered to your inbox every Friday so you never miss out.</p>
+        <form class="newsletter__form">
+          <input type="email" class="newsletter__input" placeholder="Your email address" required aria-label="Email address">
+          <button type="submit" class="btn btn--primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LIFETIME AFTERCARE ============ -->
+  <section class="section section--dark">
+    <div class="container">
+      <div class="callout" style="text-align:center;max-width:800px;margin:0 auto;border-left-color:var(--green);padding:2.5rem 3rem;" data-animate>
+        <div style="font-size:2.5rem;margin-bottom:1rem;">💚</div>
+        <h3 style="margin-bottom:0.75rem;">Lifetime Aftercare — Always</h3>
+        <p style="font-size:1.1rem;line-height:1.7;">Every animal you buy from us comes with <strong style="color:var(--green);">lifetime aftercare and advice</strong>. Whether it's a question about feeding, health, habitat upgrades, or just checking in — we're always just a phone call away.</p>
+        <div style="margin-top:1.5rem;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+          <a href="tel:01442834446" class="btn btn--primary">📞 Call Us: 01442 834446</a>
+          <a href="contact.html" class="btn btn--outline">Send a Message</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <img src="images/new-logo.png" alt="C&T Exotics" class="footer__logo-img"><div class="footer__logo">C&T <span>Exotics</span></div>
+          <p class="footer__desc">Hertfordshire's home of extraordinary animals. Specialist exotic pet shop, breeding facility, and animal experience centre.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Facebook">f</a>
+            <a href="#" class="footer__social-link" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Explore</h4>
+          <div class="footer__links">
+            <a href="animals.html" class="footer__link">Animals & Stock</a>
+            <a href="events.html" class="footer__link">Events & Workshops</a>
+            <a href="scale-club.html" class="footer__link">The Scale Club</a>
+            <a href="holiday-boarding.html" class="footer__link">Holiday Boarding</a>
+            <a href="pocket-zoo.html" class="footer__link">Pocket Zoo</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Opening Hours</h4>
+          <div class="footer__links">
+            <span class="footer__link">Mon: 10:00 – 18:00</span>
+            <span class="footer__link" style="color:var(--red)">Tue: CLOSED</span>
+            <span class="footer__link">Wed–Fri: 10:00 – 18:00</span>
+            <span class="footer__link">Sat: 10:00 – 17:00</span>
+            <span class="footer__link">Sun: 10:00 – 16:00</span>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contact</h4>
+          <div class="footer__contact-item"><span class="footer__contact-icon">📍</span><span>Unit 7, Greinan Farm, Tower Hill, Chipperfield, Herts WD4 9LU</span></div>
+          <div class="footer__contact-item"><span class="footer__contact-icon">📞</span><a href="tel:01442834446">01442 834446</a></div>
+          <div class="footer__contact-item"><span class="footer__contact-icon">✉️</span><a href="mailto:info@candtexotics.co.uk">info@candtexotics.co.uk</a></div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2025 C&T Exotics. All rights reserved.</span>
+        <span>Hertfordshire's Home of Extraordinary Animals</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ EVENT BANNER ============ -->
+  <div class="event-banner">
+    <span class="event-banner__close">&times;</span>
+    <div class="event-banner__icon">🌙</div>
+    <div class="event-banner__content">
+      <div class="event-banner__title">Reptile Night — Fri 28th Feb</div>
+      <div class="event-banner__date">7pm – 9pm &middot; 6 spots left</div>
+      <a href="events.html" class="btn btn--primary btn--small" style="margin-top:0.5rem;font-size:0.75rem;padding:0.35rem 0.9rem;">Book Now</a>
+    </div>
+  </div>
+
+  <!-- ============ SCRIPTS ============ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+
+  <!-- Category Filter Logic -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const categoryBtns = document.querySelectorAll('.category-btn');
+      const animalCategories = document.querySelectorAll('.animal-category');
+
+      categoryBtns.forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          // Update active button
+          categoryBtns.forEach(function(b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+
+          const selected = btn.getAttribute('data-category');
+
+          if (selected === 'all') {
+            // Show all categories
+            animalCategories.forEach(function(cat) {
+              cat.classList.add('active');
+            });
+          } else {
+            // Show only the selected category
+            animalCategories.forEach(function(cat) {
+              if (cat.getAttribute('data-category') === selected) {
+                cat.classList.add('active');
+              } else {
+                cat.classList.remove('active');
+              }
+            });
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>

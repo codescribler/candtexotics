@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — C&T Exotics</title>
+  <meta name="description" content="Get in touch with C&T Exotics. Phone, email, contact form, and directions to our exotic pet shop in Chipperfield, Hertfordshire.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦎</text></svg>">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="nav" role="navigation">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo">
+        <img src="images/new-logo.png" alt="C&T Exotics" class="nav__logo-img">
+        C&T <span>Exotics</span>
+      </a>
+      <div class="nav__links">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="visit-us.html" class="nav__link">Visit Us</a>
+        <a href="animals.html" class="nav__link">Animals</a>
+        <a href="events.html" class="nav__link">Events</a>
+        <a href="scale-club.html" class="nav__link">Scale Club</a>
+        <a href="holiday-boarding.html" class="nav__link">Boarding</a>
+        <a href="pocket-zoo.html" class="nav__link">Pocket Zoo</a>
+        <a href="contact.html" class="nav__link active">Contact</a>
+      </div>
+      <a href="visit-us.html" class="btn btn--primary btn--small nav__cta">Plan Your Visit</a>
+      <a href="tel:01442834446" class="nav__phone">📞 01442 834446</a>
+      <button class="nav__toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-nav" role="navigation">
+    <a href="index.html" class="mobile-nav__link">Home</a>
+    <a href="visit-us.html" class="mobile-nav__link">Visit Us</a>
+    <a href="animals.html" class="mobile-nav__link">Animals & Stock</a>
+    <a href="events.html" class="mobile-nav__link">Events & Workshops</a>
+    <a href="scale-club.html" class="mobile-nav__link">The Scale Club</a>
+    <a href="holiday-boarding.html" class="mobile-nav__link">Holiday Boarding</a>
+    <a href="pocket-zoo.html" class="mobile-nav__link">Pocket Zoo</a>
+    <a href="contact.html" class="mobile-nav__link">Contact</a>
+    <div class="mobile-nav__contact">
+      <a href="tel:01442834446">📞 01442 834446</a>
+    </div>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero hero--short">
+    <div class="hero__bg">
+      <img src="images/hero-shop.jpg" alt="Close-up of a stunning golden snake at C&T Exotics" loading="eager">
+    </div>
+    <div class="container">
+      <div class="hero__content hero__content--center">
+        <div class="hero__label">We're Here to Help</div>
+        <h1 class="hero__title">Get In <em>Touch</em></h1>
+        <p class="hero__subtitle">Got a question about an animal, want to book a service, or just need directions? We're always happy to help — drop us a message or give us a ring.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT GRID ============ -->
+  <section class="section section--dark" data-animate>
+    <div class="container">
+      <div class="about-split" style="align-items:start;">
+        <!-- Left: Contact Form -->
+        <div data-animate>
+          <span class="section-label">Send a Message</span>
+          <h2 style="margin-bottom:1.5rem;">Drop Us a Line</h2>
+          <p style="margin-bottom:2rem;">Fill in the form below and we'll get back to you as quickly as we can — usually within a few hours during opening times.</p>
+
+          <form id="contact-form" class="form form--wide">
+            <div class="form__row">
+              <div class="form__group">
+                <label for="contact-name" class="form__label">Name</label>
+                <input type="text" id="contact-name" class="form__input" placeholder="Your full name" required>
+              </div>
+              <div class="form__group">
+                <label for="contact-email" class="form__label">Email</label>
+                <input type="email" id="contact-email" class="form__input" placeholder="your@email.com" required>
+              </div>
+            </div>
+            <div class="form__row">
+              <div class="form__group">
+                <label for="contact-phone" class="form__label">Phone</label>
+                <input type="tel" id="contact-phone" class="form__input" placeholder="Your phone number">
+              </div>
+              <div class="form__group">
+                <label for="contact-enquiry" class="form__label">Enquiry Type</label>
+                <select id="contact-enquiry" class="form__select" required>
+                  <option value="" disabled selected>Select an option</option>
+                  <option value="general">General Enquiry</option>
+                  <option value="boarding">Holiday Boarding</option>
+                  <option value="pocket-zoo">Pocket Zoo Booking</option>
+                  <option value="event">Event Booking</option>
+                  <option value="membership">Membership Question</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form__group">
+              <label for="contact-message" class="form__label">Message</label>
+              <textarea id="contact-message" class="form__textarea" placeholder="Tell us how we can help..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--large">Send Message</button>
+          </form>
+        </div>
+
+        <!-- Right: Direct Contact Info -->
+        <div>
+          <div style="border-radius:var(--radius-xl);overflow:hidden;margin-bottom:2rem;height:220px;">
+            <img src="images/toni.jpg" alt="Toni handling a snake in the C&T Exotics shop" loading="lazy" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <span class="section-label">Direct Contact</span>
+          <h2 style="margin-bottom:1.5rem;">Prefer to Talk?</h2>
+          <p style="margin-bottom:2rem;">Sometimes it's easier to just pick up the phone. We're always happy to chat about animals, stock, services, or anything else.</p>
+
+          <div class="card" style="margin-bottom:1.25rem;">
+            <div class="card__icon">📞</div>
+            <h4 class="card__title">Phone</h4>
+            <p class="card__text">Give us a ring during opening hours and we'll answer straight away.</p>
+            <a href="tel:01442834446" class="card__link" style="font-size:1.1rem;">01442 834446 &rarr;</a>
+          </div>
+
+          <div class="card" style="margin-bottom:1.25rem;">
+            <div class="card__icon">✉️</div>
+            <h4 class="card__title">Email</h4>
+            <p class="card__text">Drop us an email any time. We typically reply within a few hours.</p>
+            <a href="mailto:info@candtexotics.co.uk" class="card__link">info@candtexotics.co.uk &rarr;</a>
+          </div>
+
+          <div class="card" style="margin-bottom:1.25rem;">
+            <div class="card__icon">📍</div>
+            <h4 class="card__title">Visit Us</h4>
+            <p class="card__text">
+              Unit 7, Greinan Farm,<br>
+              Tower Hill, Chipperfield,<br>
+              Hertfordshire WD4 9LU
+            </p>
+            <a href="visit-us.html" class="card__link">Get Directions &rarr;</a>
+          </div>
+
+          <div style="margin-top:2rem;">
+            <h4 style="margin-bottom:1rem;font-size:1rem;">Opening Hours</h4>
+            <div class="hours-table">
+              <div class="hours-row">
+                <span class="hours-row__day">Monday</span>
+                <span class="hours-row__time">10:00 – 18:00</span>
+              </div>
+              <div class="hours-row hours-row--closed">
+                <span class="hours-row__day">Tuesday</span>
+                <span class="hours-row__time">CLOSED</span>
+              </div>
+              <div class="hours-row">
+                <span class="hours-row__day">Wednesday</span>
+                <span class="hours-row__time">10:00 – 18:00</span>
+              </div>
+              <div class="hours-row">
+                <span class="hours-row__day">Thursday</span>
+                <span class="hours-row__time">10:00 – 18:00</span>
+              </div>
+              <div class="hours-row">
+                <span class="hours-row__day">Friday</span>
+                <span class="hours-row__time">10:00 – 18:00</span>
+              </div>
+              <div class="hours-row">
+                <span class="hours-row__day">Saturday</span>
+                <span class="hours-row__time">10:00 – 17:00</span>
+              </div>
+              <div class="hours-row">
+                <span class="hours-row__day">Sunday</span>
+                <span class="hours-row__time">10:00 – 16:00</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MAP ============ -->
+  <section class="section section--earth" data-animate>
+    <div class="container">
+      <div class="section__header">
+        <span class="section-label">Location</span>
+        <h2>Find Us on the Map</h2>
+      </div>
+      <div class="map-container" data-animate>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2471.5!2d-0.4973!3d51.7142!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTHCsDQyJzUxLjEiTiAwwrAyOSc1MC4zIlc!5e0!3m2!1sen!2suk!4v1" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="C&T Exotics location on Google Maps"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VISIT REMINDER ============ -->
+  <section class="section section--dark" data-animate>
+    <div class="container">
+      <div style="max-width:750px;margin:0 auto;">
+        <div style="border-radius:var(--radius-xl);overflow:hidden;position:relative;" data-animate>
+          <img src="images/agamids.jpg" alt="Friendly bearded dragon at C&T Exotics" loading="lazy" style="width:100%;height:260px;object-fit:cover;display:block;filter:brightness(0.35);">
+          <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem;">
+            <h3 style="margin-bottom:0.75rem;">We'd Love to See You in Person</h3>
+            <p style="color:var(--text-secondary);max-width:500px;margin-bottom:1.25rem;">No appointment needed — just turn up during opening hours and we'll show you around. We're always happy to help.</p>
+            <a href="visit-us.html" class="btn btn--primary">Plan Your Visit</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER ============ -->
+  <section class="section section--green">
+    <div class="container">
+      <div class="newsletter" data-animate>
+        <h3>Get the Weekly Stock List</h3>
+        <p>New arrivals, back in stock, and exclusive offers every Friday. Be the first to know what's in the shop.</p>
+        <form class="newsletter__form">
+          <input type="email" class="newsletter__input" placeholder="Your email address" required aria-label="Email address">
+          <button type="submit" class="btn btn--primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <img src="images/new-logo.png" alt="C&T Exotics" class="footer__logo-img"><div class="footer__logo">C&T <span>Exotics</span></div>
+          <p class="footer__desc">Hertfordshire's home of extraordinary animals. Specialist exotic pet shop, breeding facility, and animal experience centre.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Facebook">f</a>
+            <a href="#" class="footer__social-link" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Explore</h4>
+          <div class="footer__links">
+            <a href="animals.html" class="footer__link">Animals & Stock</a>
+            <a href="events.html" class="footer__link">Events & Workshops</a>
+            <a href="scale-club.html" class="footer__link">The Scale Club</a>
+            <a href="holiday-boarding.html" class="footer__link">Holiday Boarding</a>
+            <a href="pocket-zoo.html" class="footer__link">Pocket Zoo</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Opening Hours</h4>
+          <div class="footer__links">
+            <span class="footer__link">Mon: 10:00 – 18:00</span>
+            <span class="footer__link" style="color:var(--red)">Tue: CLOSED</span>
+            <span class="footer__link">Wed–Fri: 10:00 – 18:00</span>
+            <span class="footer__link">Sat: 10:00 – 17:00</span>
+            <span class="footer__link">Sun: 10:00 – 16:00</span>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contact</h4>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon">📍</span>
+            <span>Unit 7, Greinan Farm, Tower Hill, Chipperfield, Herts WD4 9LU</span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon">📞</span>
+            <a href="tel:01442834446">01442 834446</a>
+          </div>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon">✉️</span>
+            <a href="mailto:info@candtexotics.co.uk">info@candtexotics.co.uk</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2025 C&T Exotics. All rights reserved.</span>
+        <span>Hertfordshire's Home of Extraordinary Animals</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ EVENT BANNER ============ -->
+  <div class="event-banner">
+    <span class="event-banner__close">&times;</span>
+    <div class="event-banner__icon">🌙</div>
+    <div class="event-banner__content">
+      <div class="event-banner__title">Reptile Night — Fri 28th Feb</div>
+      <div class="event-banner__date">7pm – 9pm &middot; 6 spots left</div>
+      <a href="events.html" class="btn btn--primary btn--small" style="margin-top:0.5rem;font-size:0.75rem;padding:0.35rem 0.9rem;">Book Now</a>
+    </div>
+  </div>
+
+  <!-- ============ SCRIPTS ============ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

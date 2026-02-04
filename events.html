@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events & Workshops — C&T Exotics</title>
+  <meta name="description" content="Unforgettable exotic animal experiences in Hertfordshire. After-dark reptile nights, keeper workshops, junior clubs and more. Limited spots — book now.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦎</text></svg>">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="nav" role="navigation">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo">
+        <img src="images/new-logo.png" alt="C&T Exotics" class="nav__logo-img">
+        C&T <span>Exotics</span>
+      </a>
+      <div class="nav__links">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="visit-us.html" class="nav__link">Visit Us</a>
+        <a href="animals.html" class="nav__link">Animals</a>
+        <a href="events.html" class="nav__link active">Events</a>
+        <a href="scale-club.html" class="nav__link">Scale Club</a>
+        <a href="holiday-boarding.html" class="nav__link">Boarding</a>
+        <a href="pocket-zoo.html" class="nav__link">Pocket Zoo</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+      </div>
+      <a href="visit-us.html" class="btn btn--primary btn--small nav__cta">Plan Your Visit</a>
+      <a href="tel:01442834446" class="nav__phone">📞 01442 834446</a>
+      <button class="nav__toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-nav" role="navigation">
+    <a href="index.html" class="mobile-nav__link">Home</a>
+    <a href="visit-us.html" class="mobile-nav__link">Visit Us</a>
+    <a href="animals.html" class="mobile-nav__link">Animals & Stock</a>
+    <a href="events.html" class="mobile-nav__link">Events & Workshops</a>
+    <a href="scale-club.html" class="mobile-nav__link">The Scale Club</a>
+    <a href="holiday-boarding.html" class="mobile-nav__link">Holiday Boarding</a>
+    <a href="pocket-zoo.html" class="mobile-nav__link">Pocket Zoo</a>
+    <a href="contact.html" class="mobile-nav__link">Contact</a>
+    <div class="mobile-nav__contact">
+      <a href="tel:01442834446">📞 01442 834446</a>
+    </div>
+  </div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero hero--medium">
+    <div class="hero__bg">
+      <img src="images/encounter-1.jpg" alt="Exotic animal encounter event at C&T Exotics" loading="eager">
+    </div>
+    <div class="container">
+      <div class="hero__content hero__content--center">
+        <div class="hero__label">Events & Experiences</div>
+        <h1 class="hero__title">Experiences You Can't Get <em>Anywhere Else</em></h1>
+        <p class="hero__subtitle">From atmospheric after-dark evenings to hands-on keeper workshops. Limited spots, unforgettable encounters.</p>
+        <div class="hero__ctas">
+          <a href="#upcoming" class="btn btn--primary btn--large">See What's Coming Up</a>
+          <a href="#after-dark" class="btn btn--outline btn--large">After Dark Events</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Explore</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============ NEXT EVENT COUNTDOWN ============ -->
+  <section class="section section--earth" style="padding:clamp(2.5rem,5vw,4rem) 0;">
+    <div class="container">
+      <div data-animate style="background:linear-gradient(135deg, rgba(74,222,128,0.08), rgba(74,222,128,0.02));border:1px solid rgba(74,222,128,0.2);border-radius:var(--radius-xl);padding:clamp(2rem,4vw,3.5rem);text-align:center;position:relative;overflow:hidden;">
+        <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--green),transparent);"></div>
+        <p style="font-family:var(--font-display);font-size:0.8rem;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:var(--amber);margin-bottom:1rem;">Next Event</p>
+        <h2 style="font-size:clamp(1.5rem,3.5vw,2.5rem);margin-bottom:0.5rem;">🌙 Reptile Night — Friday 28th February, 7pm</h2>
+        <p style="color:var(--text-secondary);font-size:1.1rem;margin-bottom:2rem;">An atmospheric evening of handling, behind-the-scenes tours, and new arrivals</p>
+
+        <div data-countdown="2025-02-28T19:00:00" style="display:flex;justify-content:center;gap:clamp(0.75rem,2vw,1.5rem);margin-bottom:2rem;flex-wrap:wrap;">
+          <div style="background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:var(--radius-md);padding:clamp(0.75rem,2vw,1.25rem) clamp(1rem,2.5vw,1.75rem);min-width:80px;">
+            <div class="countdown-days" style="font-family:var(--font-display);font-size:clamp(1.75rem,4vw,2.75rem);font-weight:800;color:var(--green);line-height:1;">--</div>
+            <div style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-muted);margin-top:0.25rem;">Days</div>
+          </div>
+          <div style="background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:var(--radius-md);padding:clamp(0.75rem,2vw,1.25rem) clamp(1rem,2.5vw,1.75rem);min-width:80px;">
+            <div class="countdown-hours" style="font-family:var(--font-display);font-size:clamp(1.75rem,4vw,2.75rem);font-weight:800;color:var(--green);line-height:1;">--</div>
+            <div style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-muted);margin-top:0.25rem;">Hours</div>
+          </div>
+          <div style="background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:var(--radius-md);padding:clamp(0.75rem,2vw,1.25rem) clamp(1rem,2.5vw,1.75rem);min-width:80px;">
+            <div class="countdown-mins" style="font-family:var(--font-display);font-size:clamp(1.75rem,4vw,2.75rem);font-weight:800;color:var(--green);line-height:1;">--</div>
+            <div style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-muted);margin-top:0.25rem;">Mins</div>
+          </div>
+          <div style="background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:var(--radius-md);padding:clamp(0.75rem,2vw,1.25rem) clamp(1rem,2.5vw,1.75rem);min-width:80px;">
+            <div class="countdown-secs" style="font-family:var(--font-display);font-size:clamp(1.75rem,4vw,2.75rem);font-weight:800;color:var(--green);line-height:1;">--</div>
+            <div style="font-size:0.7rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-muted);margin-top:0.25rem;">Secs</div>
+          </div>
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:center;gap:1.5rem;flex-wrap:wrap;">
+          <a href="contact.html" class="btn btn--primary btn--large">Book Now — 6 Spots Left</a>
+          <span style="color:var(--red);font-weight:700;font-size:0.9rem;animation:pulse 2s ease-in-out infinite;">Only 6 of 20 spots remaining</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ UPCOMING EVENTS CALENDAR ============ -->
+  <section id="upcoming" class="section section--dark">
+    <div class="container">
+      <div class="section__header" data-animate>
+        <span class="section-label">What's Coming Up</span>
+        <h2>Upcoming Events</h2>
+        <p>Every event is limited capacity. When they're gone, they're gone. Book early to avoid disappointment.</p>
+      </div>
+
+      <div class="grid grid--3 grid--no-fade">
+
+        <!-- Event 1: Reptile Night -->
+        <div class="event-card event-card--next" style="flex-direction:column;">
+          <div class="event-card__next-label">Next Event</div>
+          <div class="event-card__date-block" style="border-right:none;border-bottom:1px solid var(--border-subtle);">
+            <div class="event-card__day">28</div>
+            <div class="event-card__month">Feb</div>
+          </div>
+          <div class="event-card__body">
+            <span class="event-card__badge event-card__badge--monthly">Monthly</span>
+            <h3 class="event-card__title">🌙 Reptile Night</h3>
+            <p class="event-card__desc">Evening open event with atmospheric lighting, handling sessions, and behind-the-scenes breeding facility tour. 7–9pm.</p>
+            <div class="event-card__footer">
+              <div>
+                <span class="event-card__price">£10 / £25 family</span>
+              </div>
+              <span class="event-card__spots event-card__spots--low">6 of 20 spots left</span>
+            </div>
+            <a href="contact.html" class="btn btn--primary btn--small" style="margin-top:1rem;width:100%;">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Event 2: Feeding Frenzy Friday -->
+        <div class="event-card" style="flex-direction:column;">
+          <div class="event-card__date-block" style="border-right:none;border-bottom:1px solid var(--border-subtle);">
+            <div class="event-card__day">07</div>
+            <div class="event-card__month">Mar</div>
+          </div>
+          <div class="event-card__body">
+            <span class="event-card__badge event-card__badge--free">Free</span>
+            <h3 class="event-card__title">🍽️ Feeding Frenzy Friday</h3>
+            <p class="event-card__desc">Watch feeding time across the entire shop. Staff on hand to explain every feeding behaviour. 4–6pm.</p>
+            <div class="event-card__footer">
+              <div>
+                <span class="event-card__price event-card__price--free">FREE</span>
+              </div>
+              <span class="event-card__spots" style="color:var(--green);">Open to all</span>
+            </div>
+            <a href="contact.html" class="btn btn--primary btn--small" style="margin-top:1rem;width:100%;">Just Turn Up</a>
+          </div>
+        </div>
+
+        <!-- Event 3: Junior Keeper Club -->
+        <div class="event-card" style="flex-direction:column;">
+          <div class="event-card__date-block" style="border-right:none;border-bottom:1px solid var(--border-subtle);">
+            <div class="event-card__day">08</div>
+            <div class="event-card__month">Mar</div>
+          </div>
+          <div class="event-card__body">
+            <span class="event-card__badge event-card__badge--monthly">Monthly</span>
+            <h3 class="event-card__title">🏅 Junior Keeper Club</h3>
+            <p class="event-card__desc">Saturday morning hands-on session for young animal lovers aged 6–14. Earn Keeper Passport badges. 10–11:30am.</p>
+            <div class="event-card__footer">
+              <div>
+                <span class="event-card__price">£8 per child</span>
+              </div>
+              <span class="event-card__spots">12 spots left</span>
+            </div>
+            <a href="contact.html" class="btn btn--primary btn--small" style="margin-top:1rem;width:100%;">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Event 4: First Reptile Workshop -->
+        <div class="event-card" style="flex-direction:column;">
+          <div class="event-card__date-block" style="border-right:none;border-bottom:1px solid var(--border-subtle);">
+            <div class="event-card__day">15</div>
+            <div class="event-card__month">Mar</div>
+          </div>
+          <div class="event-card__body">
+            <span class="event-card__badge event-card__badge--monthly">Monthly</span>
+            <h3 class="event-card__title">📚 First Reptile Workshop</h3>
+            <p class="event-card__desc">Everything you need to know before getting your first reptile. Handling time included. 10am–12pm.</p>
+            <div class="event-card__footer">
+              <div>
+                <span class="event-card__price">£20 per person</span>
+              </div>
+              <span class="event-card__spots event-card__spots--low">5 spots left</span>
+            </div>
+            <a href="contact.html" class="btn btn--primary btn--small" style="margin-top:1rem;width:100%;">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Event 5: Venomous & Dangerous Talk -->
+        <div class="event-card" style="flex-direction:column;">
+          <div class="event-card__date-block" style="border-right:none;border-bottom:1px solid var(--border-subtle);">
+            <div class="event-card__day">28</div>
+            <div class="event-card__month">Mar</div>
+          </div>
+          <div class="event-card__body">
+            <div style="display:flex;gap:0.4rem;flex-wrap:wrap;">
+              <span class="event-card__badge event-card__badge--adults">Adults 16+</span>
+              <span class="event-card__badge event-card__badge--quarterly">Quarterly</span>
+            </div>
+            <h3 class="event-card__title">🐍 Venomous & Dangerous Talk</h3>
+            <p class="event-card__desc">Carl's specialist talk on venomous species, film industry stories, and close-up viewing. 7:30–9pm.</p>
+            <div class="event-card__footer">
+              <div>
+                <span class="event-card__price">£15 per person</span>
+              </div>
+              <span class="event-card__spots event-card__spots--low">4 of 15 spots left</span>
+            </div>
+            <a href="contact.html" class="btn btn--primary btn--small" style="margin-top:1rem;width:100%;">Book Now</a>
+          </div>
+        </div>
+
+        <!-- Event 6: Nocturnal Explorers -->
+        <div class="event-card" style="flex-direction:column;">
+          <div class="event-card__date-block" style="border-right:none;border-bottom:1px solid var(--border-subtle);">
+            <div class="event-card__day">05</div>
+            <div class="event-card__month">Apr</div>
+          </div>
+          <div class="event-card__body">
+            <span class="event-card__badge event-card__badge--quarterly">Quarterly</span>
+            <h3 class="event-card__title">🔦 Nocturnal Explorers</h3>
+            <p class="event-card__desc">Kids bring torches to explore the shop after hours. Activity sheet, quiz, and prizes. Ages 5–12. 6–7:30pm.</p>
+            <div class="event-card__footer">
+              <div>
+                <span class="event-card__price">£12 per child</span>
+              </div>
+              <span class="event-card__spots">8 spots left</span>
+            </div>
+            <a href="contact.html" class="btn btn--primary btn--small" style="margin-top:1rem;width:100%;">Book Now</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AFTER DARK EVENTS ============ -->
+  <section id="after-dark" class="section section--earth section--decorated">
+    <div class="container">
+      <div class="section__header" data-animate>
+        <span class="section-label">🌙 After Dark</span>
+        <h2>When the Sun Goes Down, the Shop Comes Alive</h2>
+        <p>Our nocturnal animals are most active at dusk. After-dark events let you experience the shop in an entirely different way — atmospheric lighting, quieter surroundings, and animals at their most engaged.</p>
+      </div>
+
+      <div class="grid grid--2 grid--no-fade">
+
+        <!-- Reptile Night -->
+        <div class="card card--has-image">
+          <div class="card__image"><img src="images/encounter-1.jpg" alt="Reptile Night event at C&T Exotics" loading="lazy"></div>
+          <div class="card__body">
+            <h3 class="card__title">🌙 Reptile Night</h3>
+            <p style="font-size:0.8rem;color:var(--green);font-weight:600;margin-bottom:0.75rem;">Monthly &middot; £10 per person / £25 per family</p>
+            <p class="card__text">Our signature evening open event. The shop transforms with atmospheric lighting for an immersive experience. Enjoy hands-on handling sessions with a rotating selection of species, meet the latest new arrivals, and get an exclusive behind-the-scenes tour of our breeding facility. Light refreshments included.</p>
+            <p style="font-size:0.85rem;color:var(--amber);margin-top:0.75rem;font-weight:600;">Max 20 people &middot; Last Friday of every month &middot; 7–9pm</p>
+          </div>
+        </div>
+
+        <!-- Venomous & Dangerous -->
+        <div class="card card--has-image">
+          <div class="card__image"><img src="images/boas.jpg" alt="Close-up of a snake at C&T Exotics" loading="lazy"></div>
+          <div class="card__body">
+            <h3 class="card__title">🐍 Venomous & Dangerous</h3>
+            <p style="font-size:0.8rem;color:var(--red);font-weight:600;margin-bottom:0.75rem;">Quarterly &middot; £15 per person &middot; Ages 16+</p>
+            <p class="card__text">Carl's specialist talk on the world's most dangerous reptiles and arachnids. Hear incredible stories from his time in the film industry working alongside some of the biggest names in Hollywood. Get up-close viewing of venomous species you won't see anywhere else. An adults-only evening that sells out fast.</p>
+            <p style="font-size:0.85rem;color:var(--amber);margin-top:0.75rem;font-weight:600;">Max 15 people &middot; Quarterly on Fridays &middot; 7:30–9pm</p>
+          </div>
+        </div>
+
+        <!-- Feeding Frenzy Friday -->
+        <div class="card card--has-image">
+          <div class="card__image"><img src="images/agamids.jpg" alt="Agamid lizard feeding at C&T Exotics" loading="lazy"></div>
+          <div class="card__body">
+            <h3 class="card__title">🍽️ Feeding Frenzy Friday</h3>
+            <p style="font-size:0.8rem;color:var(--green);font-weight:600;margin-bottom:0.75rem;">Monthly &middot; FREE</p>
+            <p class="card__text">Every first Friday of the month, join us from 4–6pm and watch feeding time across the entire shop. Staff are on hand to explain every feeding behaviour — from the strike of a snake to the patient stalk of a mantis. Completely free and great for families. No booking required, just turn up.</p>
+            <p style="font-size:0.85rem;color:var(--amber);margin-top:0.75rem;font-weight:600;">Open to all &middot; First Friday of every month &middot; 4–6pm</p>
+          </div>
+        </div>
+
+        <!-- Nocturnal Explorers -->
+        <div class="card card--has-image">
+          <div class="card__image"><img src="images/geckos.jpg" alt="Gecko exploring at night" loading="lazy"></div>
+          <div class="card__body">
+            <h3 class="card__title">🔦 Nocturnal Explorers</h3>
+            <p style="font-size:0.8rem;color:var(--amber);font-weight:600;margin-bottom:0.75rem;">Quarterly &middot; £12 per child</p>
+            <p class="card__text">A magical Saturday evening adventure for kids. Armed with torches, children explore the shop in near-darkness, discovering which animals come alive at night. Every child receives an activity sheet and quiz to complete as they explore. Prizes for the top scorers. Ages 5–12, accompanied by an adult.</p>
+            <p style="font-size:0.85rem;color:var(--amber);margin-top:0.75rem;font-weight:600;">Max 15 children &middot; Quarterly on Saturdays &middot; 6–7:30pm</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ KEEPER ACADEMY ============ -->
+  <section id="keeper-academy" class="section section--dark">
+    <div class="container">
+      <div class="section__header" data-animate>
+        <span class="section-label">📚 Keeper Academy</span>
+        <h2>Learn from the Experts</h2>
+        <p>Whether you're thinking about your first reptile or you're an experienced keeper looking to level up, our workshops are taught by people who live and breathe exotic animals.</p>
+      </div>
+
+      <div class="grid grid--2 grid--no-fade">
+
+        <!-- First Reptile Workshop -->
+        <div class="card card--has-image">
+          <div class="card__image"><img src="images/hero-shop.jpg" alt="Hands-on reptile workshop at C&T Exotics" loading="lazy"></div>
+          <div class="card__body">
+            <h3 class="card__title">📚 First Reptile Workshop</h3>
+            <p style="font-size:0.8rem;color:var(--green);font-weight:600;margin-bottom:0.75rem;">Monthly &middot; £20 per person &middot; 2 hours</p>
+            <p class="card__text">Everything you need to know before getting your first reptile. We cover species selection, habitat setup, heating, lighting, feeding, and handling. You'll get hands-on time with beginner-friendly species and leave with the confidence to choose the right animal for your lifestyle. Every attendee receives a 10% discount voucher for their first purchase.</p>
+            <a href="contact.html" class="card__link">Book a spot &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Advanced Keeper Series -->
+        <div class="card card--has-image">
+          <div class="card__image"><img src="images/varanus.jpg" alt="Monitor lizard at C&T Exotics" loading="lazy"></div>
+          <div class="card__body">
+            <h3 class="card__title">🎓 Advanced Keeper Series</h3>
+            <p style="font-size:0.8rem;color:var(--amber);font-weight:600;margin-bottom:0.75rem;">Quarterly &middot; £25 per person</p>
+            <p class="card__text">Deep-dive sessions on specialist topics, rotating each quarter: Breeding, Bioactive Vivariums, Health & First Aid, and Nutrition. Led by Carl, these small-group workshops are designed for experienced keepers who want to push their knowledge further. Intimate sessions with a maximum of 8 people for genuine depth and Q&A time.</p>
+            <a href="contact.html" class="card__link">Book a spot &rarr;</a>
+          </div>
+        </div>
+
+        <!-- School Holiday Workshops -->
+        <div class="card card--has-image">
+          <div class="card__image"><img src="images/encounter-2.jpg" alt="Children enjoying animal encounter at C&T Exotics" loading="lazy"></div>
+          <div class="card__body">
+            <h3 class="card__title">🎨 School Holiday Workshops</h3>
+            <p style="font-size:0.8rem;color:var(--green);font-weight:600;margin-bottom:0.75rem;">Every half-term &middot; £15 per child</p>
+            <p class="card__text">Full morning sessions packed with hands-on learning and fun. Each holiday has a different theme — Rainforest Explorers, Desert Survivors, Creepy Crawlies, and more. Kids enjoy a mix of animal handling, crafts, and a quiz with prizes. A brilliant way to fill a holiday morning with something genuinely educational and exciting.</p>
+            <a href="contact.html" class="card__link">Book a spot &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Junior Keeper Club -->
+        <div class="card card--has-image">
+          <div class="card__image"><img src="images/corn-snakes.jpg" alt="Junior keeper handling a corn snake" loading="lazy"></div>
+          <div class="card__body">
+            <h3 class="card__title">🏅 Junior Keeper Club</h3>
+            <p style="font-size:0.8rem;color:var(--amber);font-weight:600;margin-bottom:0.75rem;">Monthly &middot; £8 per child</p>
+            <p class="card__text">Saturday morning sessions for young animal enthusiasts aged 6–14. Each month covers a different topic with hands-on handling, a learning activity, and the chance to earn a Keeper Passport badge. Collect all 12 badges across the year to earn your official Junior Keeper Certificate — a real achievement to be proud of.</p>
+            <a href="#passport" class="card__link">See the Keeper Passport &rarr;</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ JUNIOR KEEPER PASSPORT ============ -->
+  <section id="passport" class="section section--earth">
+    <div class="container">
+      <div class="section__header" data-animate>
+        <span class="section-label">🏅 The Keeper Passport</span>
+        <h2>Collect All 12 Badges to Earn Your Junior Keeper Certificate</h2>
+        <p>Each monthly session earns a new badge. Complete the full set and receive an official Junior Keeper Certificate, a free C&T Exotics t-shirt, and lifetime bragging rights.</p>
+      </div>
+
+      <div class="badge-grid" data-animate>
+        <div class="badge-item badge-item--earned">
+          <div class="badge-item__icon">🐍</div>
+          <div class="badge-item__label">Snakes</div>
+        </div>
+        <div class="badge-item badge-item--earned">
+          <div class="badge-item__icon">🦎</div>
+          <div class="badge-item__label">Lizards</div>
+        </div>
+        <div class="badge-item badge-item--earned">
+          <div class="badge-item__icon">🐢</div>
+          <div class="badge-item__label">Chelonia</div>
+        </div>
+        <div class="badge-item badge-item--locked">
+          <div class="badge-item__icon">🐸</div>
+          <div class="badge-item__label">Amphibians</div>
+        </div>
+        <div class="badge-item badge-item--locked">
+          <div class="badge-item__icon">🕷️</div>
+          <div class="badge-item__label">Invertebrates</div>
+        </div>
+        <div class="badge-item badge-item--locked">
+          <div class="badge-item__icon">🦔</div>
+          <div class="badge-item__label">Mammals</div>
+        </div>
+        <div class="badge-item badge-item--locked">
+          <div class="badge-item__icon">🌡️</div>
+          <div class="badge-item__label">Habitats</div>
+        </div>
+        <div class="badge-item badge-item--locked">
+          <div class="badge-item__icon">🍖</div>
+          <div class="badge-item__label">Nutrition</div>
+        </div>
+        <div class="badge-item badge-item--locked">
+          <div class="badge-item__icon">🏥</div>
+          <div class="badge-item__label">Health</div>
+        </div>
+        <div class="badge-item badge-item--locked">
+          <div class="badge-item__icon">🥚</div>
+          <div class="badge-item__label">Breeding</div>
+        </div>
+        <div class="badge-item badge-item--locked">
+          <div class="badge-item__icon">🌍</div>
+          <div class="badge-item__label">Conservation</div>
+        </div>
+        <div class="badge-item badge-item--locked">
+          <div class="badge-item__icon">⭐</div>
+          <div class="badge-item__label">Master</div>
+        </div>
+      </div>
+
+      <div data-animate style="text-align:center;margin-top:3rem;">
+        <div class="callout" style="display:inline-block;text-align:left;max-width:650px;">
+          <h4>Two Ways to Join</h4>
+          <p>Drop in for a single session at <strong style="color:var(--green);">£8 per child</strong>, or become a <strong style="color:var(--green);">Junior Keeper member at £4.99/month</strong> through The Scale Club and attend for free every month — plus get exclusive member perks.</p>
+          <a href="scale-club.html" class="card__link" style="margin-top:0.75rem;">Explore Scale Club membership &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRIVATE HIRE ============ -->
+  <section class="section section--dark">
+    <div class="container">
+      <div data-animate style="background:var(--bg-card);border:1px solid var(--border-subtle);border-radius:var(--radius-xl);padding:clamp(2.5rem,5vw,4rem);text-align:center;max-width:800px;margin:0 auto;">
+        <div style="font-size:2.5rem;margin-bottom:1.25rem;">🎯</div>
+        <h2 style="margin-bottom:1rem;">Private Hire & Custom Events</h2>
+        <p style="font-size:1.1rem;color:var(--text-secondary);margin-bottom:0.75rem;max-width:600px;margin-left:auto;margin-right:auto;">Planning something special? We can create bespoke events for private groups, team-building days, corporate away days, birthday celebrations, or educational visits.</p>
+        <p style="color:var(--text-muted);font-size:0.95rem;margin-bottom:2rem;">Tell us your group size, preferred date, and what kind of experience you're after — and we'll put together a custom package just for you.</p>
+        <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+          <a href="contact.html" class="btn btn--primary btn--large">Get in Touch</a>
+          <a href="tel:01442834446" class="btn btn--outline btn--large">📞 01442 834446</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GIFT VOUCHERS ============ -->
+  <section class="section section--green section--decorated">
+    <div class="container">
+      <div data-animate style="text-align:center;max-width:700px;margin:0 auto;">
+        <div style="font-size:3rem;margin-bottom:1.25rem;">🎁</div>
+        <h2 style="margin-bottom:1rem;">Give the Gift of an Unforgettable Experience</h2>
+        <p style="font-size:1.15rem;color:var(--text-secondary);margin-bottom:0.75rem;">Event gift vouchers are available for any of our experiences — from Reptile Night and Venomous & Dangerous evenings to Keeper Academy workshops and Junior Keeper sessions.</p>
+        <p style="color:var(--text-muted);font-size:0.95rem;margin-bottom:2.5rem;">The perfect gift for the animal lover who has everything. Available in any denomination or for a specific event.</p>
+        <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+          <a href="contact.html" class="btn btn--primary btn--large">Buy a Gift Voucher</a>
+          <a href="contact.html" class="btn btn--outline btn--large">Ask Us a Question</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER ============ -->
+  <section class="section section--earth">
+    <div class="container">
+      <div class="newsletter" data-animate>
+        <h3>Never Miss an Event</h3>
+        <p>Get notified about upcoming events, workshop dates, and exclusive early-bird booking links. Delivered to your inbox every Friday.</p>
+        <form class="newsletter__form">
+          <input type="email" class="newsletter__input" placeholder="Your email address" required aria-label="Email address">
+          <button type="submit" class="btn btn--primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <img src="images/new-logo.png" alt="C&T Exotics" class="footer__logo-img"><div class="footer__logo">C&T <span>Exotics</span></div>
+          <p class="footer__desc">Hertfordshire's home of extraordinary animals. Specialist exotic pet shop, breeding facility, and animal experience centre.</p>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="Facebook">f</a>
+            <a href="#" class="footer__social-link" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Explore</h4>
+          <div class="footer__links">
+            <a href="animals.html" class="footer__link">Animals & Stock</a>
+            <a href="events.html" class="footer__link">Events & Workshops</a>
+            <a href="scale-club.html" class="footer__link">The Scale Club</a>
+            <a href="holiday-boarding.html" class="footer__link">Holiday Boarding</a>
+            <a href="pocket-zoo.html" class="footer__link">Pocket Zoo</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Opening Hours</h4>
+          <div class="footer__links">
+            <span class="footer__link">Mon: 10:00 – 18:00</span>
+            <span class="footer__link" style="color:var(--red)">Tue: CLOSED</span>
+            <span class="footer__link">Wed–Fri: 10:00 – 18:00</span>
+            <span class="footer__link">Sat: 10:00 – 17:00</span>
+            <span class="footer__link">Sun: 10:00 – 16:00</span>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contact</h4>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon">📍</span>
+            <span>Unit 7, Greinan Farm, Tower Hill, Chipperfield, Herts WD4 9LU</span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon">📞</span>
+            <a href="tel:01442834446">01442 834446</a>
+          </div>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon">✉️</span>
+            <a href="mailto:info@candtexotics.co.uk">info@candtexotics.co.uk</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2025 C&T Exotics. All rights reserved.</span>
+        <span>Hertfordshire's Home of Extraordinary Animals</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ EVENT BANNER ============ -->
+  <div class="event-banner">
+    <span class="event-banner__close">&times;</span>
+    <div class="event-banner__icon">🌙</div>
+    <div class="event-banner__content">
+      <div class="event-banner__title">Reptile Night — Fri 28th Feb</div>
+      <div class="event-banner__date">7pm – 9pm &middot; 6 spots left</div>
+      <a href="contact.html" class="btn btn--primary btn--small" style="margin-top:0.5rem;font-size:0.75rem;padding:0.35rem 0.9rem;">Book Now</a>
+    </div>
+  </div>
+
+  <!-- ============ SCRIPTS ============ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+
+  <!-- Countdown Timer -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      var countdownEl = document.querySelector('[data-countdown]');
+      if (!countdownEl) return;
+      var target = new Date(countdownEl.getAttribute('data-countdown')).getTime();
+
+      function update() {
+        var now = new Date().getTime();
+        var diff = target - now;
+        if (diff < 0) {
+          document.querySelector('.countdown-days').textContent = '0';
+          document.querySelector('.countdown-hours').textContent = '0';
+          document.querySelector('.countdown-mins').textContent = '0';
+          document.querySelector('.countdown-secs').textContent = '0';
+          return;
+        }
+        var days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        var hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        var mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+        var secs = Math.floor((diff % (1000 * 60)) / 1000);
+        document.querySelector('.countdown-days').textContent = days;
+        document.querySelector('.countdown-hours').textContent = hours;
+        document.querySelector('.countdown-mins').textContent = mins;
+        document.querySelector('.countdown-secs').textContent = secs;
+      }
+      update();
+      setInterval(update, 1000);
+    });
+  </script>
+</body>
+</html>
